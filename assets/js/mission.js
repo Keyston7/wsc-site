@@ -104,12 +104,12 @@
     var all = D.missions.every(function (m) { return S.done[m.id]; });
     var gate = gateOpen();
     return '<section class="cert-box" id="certificate"><h3>Your certificate</h3>' +
-      (gate ? '<p>Completed the VA health care mission? You can print a <b>"VA Registered"</b> certificate now, and a full <b>Mission Complete</b> certificate when you finish every mission.</p>' :
+      (gate ? '<p>Completed the VA health care mission? You can print a <b>"Basic Training Complete"</b> certificate now, and a full <b>Mission Complete</b> certificate when you finish every mission.</p>' :
         "<p>Complete Phase 1's priority mission, <b>Enroll in VA health care</b>, to earn your first certificate.</p>") +
       '<label class="namefield">Name on certificate <input type="text" id="cert-name" maxlength="60" value="' + esc(S.name) + '" placeholder="Your name"></label>' +
-      '<div class="actions"><button type="button" class="btn navy" id="print-cert"' + (gate ? "" : " disabled") + ">Print " + (all ? "Mission Complete" : "VA Registered") + " certificate</button>" +
+      '<div class="actions"><button type="button" class="btn navy" id="print-cert"' + (gate ? "" : " disabled") + ">Print " + (all ? "Mission Complete" : "Basic Training Complete") + " certificate</button>" +
       '<button type="button" class="btn ghost" id="reset">Reset my progress</button></div>' +
-      '<div class="cert" id="cert-print" aria-hidden="true"><div class="cert-inner"><img src="../assets/img/wsc-mark.png" alt=""><p class="c1">Warrior Summit Coalition</p><p class="c2">Certificate of Achievement</p><p class="c3">This certifies that</p><p class="c4" id="cert-name-out">' + esc(S.name || "______________________") + "</p><p class=\"c3\">has completed the</p><p class=\"c5\">" + (all ? "WSC Mission Path · Mission Complete" : "WSC Mission Path · VA Registered") + "</p><p class=\"c3\">Rank achieved: " + esc(rank().r.name) + " · " + xp() + " XP · " + new Date().toLocaleDateString() + "</p><p class=\"c6\">From Service to Stronger Tomorrows</p></div></div></section>";
+      '<div class="cert" id="cert-print" aria-hidden="true"><div class="cert-inner"><img src="../assets/img/wsc-mark.png" alt=""><p class="c1">Warrior Summit Coalition</p><p class="c2">Certificate of Achievement</p><p class="c3">This certifies that</p><p class="c4" id="cert-name-out">' + esc(S.name || "______________________") + "</p><p class=\"c3\">has completed the</p><p class=\"c5\">" + (all ? "WSC Mission Path · Mission Complete" : "WSC Mission Path · Basic Training Complete") + "</p><p class=\"c3\">Rank achieved: " + esc(rank().r.name) + " · " + xp() + " XP · " + new Date().toLocaleDateString() + "</p><p class=\"c6\">From Service to Stronger Tomorrows</p><p class=\"c7\">Issued by Warrior Summit Coalition for completing its educational Mission Path. This is not a VA document and does not confirm VA enrollment or eligibility.</p></div></div></section>";
   }
 
   var PILLAR_NAMES = window.WSC_PILLAR_NAMES || {};
