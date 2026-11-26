@@ -16,7 +16,7 @@ window.WSC_MISSION = {
     { name: "Summit Leader", at: 1 }
   ],
   phases: [
-    { id: "p1", n: 1, name: "Basic Training", tag: "Get on the VA's radar", badge: "Basic Training Complete", icon: "🩺",
+    { id: "p1", n: 1, name: "Basic Training", tag: "Get on the VA's radar", badge: "Veteran Training Complete", icon: "🩺",
       story: "Every benefits journey starts here. Get your discharge papers, open your VA.gov account and enroll in VA health care. Enrollment is the front door: it gives you care, starts the medical record that supports future claims, and unlocks many other programs." },
     { id: "p2", n: 2, name: "Claim What You Earned", tag: "Disability compensation", badge: "Claim Filed", icon: "📋",
       story: "If service affected your health, you may be owed tax-free compensation. Protect your date, get free accredited help, build your evidence and file." },
